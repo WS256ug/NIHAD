@@ -772,3 +772,19 @@ explicit payment/charge reversals; its ten targeted tests pass.
 - Isolated DOS changes against deployed Islamic placements baseline a57248a, excluding unfinished nursery work and leaving roster/grade-repair commands untouched. Package contains 21 application files plus documentation and read-only hash preflight.
 - All 360 isolated baseline tests, Django checks and migration-drift checks pass. ZIP integrity and baseline/mismatch/already-installed preflight paths verified.
 - Next milestone: upload to a private staging folder, run compatibility check, back up hosted code/database, copy update, run accounts migration 0006, restart and verify DOS access.
+
+
+## Nursery learning-area comments only (2026-11-16)
+
+- Removed the newly added overall class-teacher comment step at the school's request. Baby/Middle teachers continue entering observations for their assigned learning areas on the progress sheets.
+- Nursery reports go directly from generation to headteacher/DOS review, then approval and publication. Nursery HTML/print/PDF omit the overall class-teacher comment; other report types retain their existing workflow.
+- No database migration or changes to saved records are needed.
+- Verification: all 382 tests pass; Django system and migration-drift checks pass.
+- Next milestone: review the learning-area-only nursery report with school staff before deployment.
+
+## Namecheap nursery deployment package (2026-11-16)
+
+- Prepared artifacts/namecheap-nursery-update-20261116.zip with 21 application files, academics migrations 0010/0011, nursery illustrations, setup instructions and a read-only compatibility checker. Targets the Islamic placements plus DOS release baseline; preserves independent roster/grade-repair commands.
+- Nursery reports retain learning-area observations only and go directly to headteacher/DOS review.
+- Verified package integrity, baseline/already-installed compatibility, mismatch rejection, and reconstructed application parity with the locally tested tree (excluding independent commands). Local full suite: 382 tests passed.
+- Next milestone: upload and run the hosted compatibility check, back up, apply migrations/static collection, restart, configure nursery assignments and perform staff acceptance checks using NAMECHEAP_NURSERY_UPDATE.md. No hosted writes performed.

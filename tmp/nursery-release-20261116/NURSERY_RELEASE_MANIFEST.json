@@ -1,0 +1,93 @@
+{
+  "files": {
+    "apps/academics/forms.py": {
+      "before": "f76fdfa31b084e1aab0f0ced4acec0b452f4318708e7101a9f10b43aa8c21ee0",
+      "after": "21731706e4ea1bd7da988c85bea387177f2c37068b804d3e01f23c9e803d5ea3"
+    },
+    "apps/academics/grading.py": {
+      "before": "bcf58d94e3c99009f64811f475c7770c3a6eac997f436bd6a25e4f9fddb88b2f",
+      "after": "0d34d886c910a29a7635b06a9e62668f85f9d8ecd9d3939523bb29f159d06b86"
+    },
+    "apps/academics/management/commands/setup_nursery_progress.py": {
+      "before": null,
+      "after": "0ad120917d64db841945ec9a58f9562fb8c77958476c9c5937c558fa29d164a8"
+    },
+    "apps/academics/mark_sheets.py": {
+      "before": "09ed5b10559438145163faf2ec7b3ad662b2b8ed64d8d0983df6d8e1ae24ec70",
+      "after": "5db6228942857db06452db63d9b7372a2a9ba8a5e523c7c1b34fcea8508b0f65"
+    },
+    "apps/academics/marks.py": {
+      "before": "a01fd38fb4c20c5d013740ee2879f8180304bb8635de17d5176b241836030c34",
+      "after": "d7c599ac253c8dff5a81f9bc3dedf0e1eb5fd06baeca204be8eca28ac5a7ad38"
+    },
+    "apps/academics/migrations/0010_assessment_nursery_progress_mark_observation_and_more.py": {
+      "before": null,
+      "after": "a62b23ecdeea4ae950531ec57ce3f8c39d799d049f5c1cc67153923aa0719f10"
+    },
+    "apps/academics/migrations/0011_gradingscheme_nursery_only.py": {
+      "before": null,
+      "after": "011d716fe1d787af449934bbb0d15820e0b7d33e06c925ee06cd5b354124cc15"
+    },
+    "apps/academics/models.py": {
+      "before": "f10edf2c780a2430c89111c3aa974d956a5d88afdf55efe0246224e4a2759f55",
+      "after": "eac435f823ac795228d4af599a2d2714a2a885ff811de280486070d0c25b938d"
+    },
+    "apps/academics/section_grades.py": {
+      "before": "eae9b7eec5023b8308ea2f7b11778ee287f14a0aa084dfa99d7cb9d56f0b613f",
+      "after": "410d76767bfe9b7c303831a66186d6d119227b87c72e20e50af6bb8c80cf7e67"
+    },
+    "apps/academics/services.py": {
+      "before": "168862c20f3b6440d043a7e70fba23d30107458318cd45ddd7770b75fd3920c6",
+      "after": "6af0706b85056fe8fa81617e502a4c602e6ba997e57458715fc8ac8c073787ef"
+    },
+    "apps/reports/comments.py": {
+      "before": "44befd1d3c63279e5a7b9ebb8759216415b4f522c1f3e13b80aa1c0984123f88",
+      "after": "3d1d691de657633e263cc756979ce8cd719d9c30264d8891cc37a625a1aff781"
+    },
+    "apps/reports/endterm_pdf.py": {
+      "before": "31f10225a89e09b66a19c0bb3cf9389f103d1be55f4b1de21a45a105462a18e1",
+      "after": "2186bd08a9489beffd3a8781841920fae8bba8e1a0822b585f5c82361c222f72"
+    },
+    "apps/reports/models.py": {
+      "before": "a2388c828483aff145cdfaf213daa2137033cb3d81211ac41fe7c64b47b1db14",
+      "after": "e8a86aecad2e6de059f7d5291e912f1371beb481639f3720c9cc3195ddbd6b8c"
+    },
+    "apps/reports/nursery.py": {
+      "before": null,
+      "after": "78c7a1decc978bcf834a5e3bfb7e99f94f304dbfe1ebf3a3922b20d32e8be693"
+    },
+    "apps/reports/permissions.py": {
+      "before": "30f19016130acc0a3313d1101da1b6371f3ee846cb9700221e2c858580e1e178",
+      "after": "19b5bff142dacf098784957f1059cf6ce2e7b13708482e1b10f1d32b3c703096"
+    },
+    "apps/reports/services.py": {
+      "before": "2d1024eef0ee191e8cc2f42b53442a26efaef97ea74b9984cf2580afa40ae023",
+      "after": "4d366ea1c7ea0a7fc548f50a1ae86d5636dd2b96892db84956b7e4eb96e94659"
+    },
+    "apps/reports/views.py": {
+      "before": "322631b74c8f340d9ccd9625d18e48ec4dbcfce515490b5e4b5a728983638f10",
+      "after": "ffc8dd3e109c37796139676034e26dd5427f55c72d1239527413a6bfb3efa225"
+    },
+    "static/css/app.css": {
+      "before": "3e105176f222cd6c47a58068a223cb424613a6781df9b8022f2d503e3b2df870",
+      "after": "97cac585511d22a1319d45a8e8448fbbaf222a2473098ceb41b839eaf11e4e25"
+    },
+    "static/img/nursery-learning-atlas.png": {
+      "before": null,
+      "after": "fc36b62968a15d44af39de513e47bdebf903566abe81d288294f84ea5c8e215c"
+    },
+    "templates/academics/marks.html": {
+      "before": "f26ab06b283666bad06c0599825fbaebfe6816ddb496e62512aa35ba58517b5e",
+      "after": "7b8db41e6b57fea8425a284d5a9dfed512f021e3e45730453e47ad782a9ca11c"
+    },
+    "templates/reports/endterm.html": {
+      "before": "f4ac2f264547a72d731ea0afcc493bc79bfa23590b106bdff87a37b1d70e2773",
+      "after": "f9982eba95d70ba49ae52133acdee83afe0d54f197eb046e1bc6135176d27a4c"
+    }
+  },
+  "prerequisites": {
+    "apps/accounts/models.py": "457b1c7cb2e1f984e1f30e91f6c32800f73b9e14a02ae8c6709504c9526aa9ee",
+    "apps/accounts/permissions.py": "c3eca90e6f6dfa8482b10b9047a3b9c4831ade75c4e1462bd878a0c470676c0b",
+    "apps/academics/permissions.py": "ba2c52427d5887ed1ca451de39d3ee3461fa91e405e5471db72420b6892670c3"
+  }
+}
