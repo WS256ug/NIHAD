@@ -26,7 +26,7 @@ The final `Imported ...` success output for either class was not supplied before
 3. The user then supplied `baby_class_lillies_roster.csv`, containing 34 Active student rows. That CSV became the import source; the importer did not silently reinterpret or remove rows using the photographs.
 4. The CSV was read and validated locally, then exercised through the actual registration services in an isolated test database. The preview rolled back with zero students retained.
 
-Review record: [Baby transcription](output/student-review/baby-lillies-review.md).
+Review record: [Baby transcription](../../output/student-review/baby-lillies-review.md).
 
 ### Middle
 
@@ -81,17 +81,17 @@ Admission/enrollment on 30 October 2026 excludes students from exams held before
 
 ### Added files
 
-- [Management package initializer](apps/students/management/__init__.py).
-- [Commands package initializer](apps/students/management/commands/__init__.py).
-- [import_student_roster.py](apps/students/management/commands/import_student_roster.py): parsing, validation, placement, preview/apply control and audit metadata.
-- [test_roster_import.py](tests/test_roster_import.py): importer regression coverage.
+- [Management package initializer](../../apps/students/management/__init__.py).
+- [Commands package initializer](../../apps/students/management/commands/__init__.py).
+- [import_student_roster.py](../../apps/students/management/commands/import_student_roster.py): parsing, validation, placement, preview/apply control and audit metadata.
+- [test_roster_import.py](../../tests/test_roster_import.py): importer regression coverage.
 
 ### Existing application services reused
 
-- [Student and enrollment forms](apps/students/forms.py): `StudentRegistrationForm` and `EnrollmentForm` validate supplied values and permitted relationships/placements.
-- [Student services](apps/students/services.py): `require_manager`, `save_student`, `add_guardian_contact`, `enroll_student`.
-- [School services](apps/schools/services.py): `lock_school` serialises application writes on the school record; `write_record` validates models, records the acting user and writes audit history.
-- [Student models](apps/students/models.py): `Student`, `StudentNumber`, `Guardian`, `StudentGuardian`, `Enrollment`.
+- [Student and enrollment forms](../../apps/students/forms.py): `StudentRegistrationForm` and `EnrollmentForm` validate supplied values and permitted relationships/placements.
+- [Student services](../../apps/students/services.py): `require_manager`, `save_student`, `add_guardian_contact`, `enroll_student`.
+- [School services](../../apps/schools/services.py): `lock_school` serialises application writes on the school record; `write_record` validates models, records the acting user and writes audit history.
+- [Student models](../../apps/students/models.py): `Student`, `StudentNumber`, `Guardian`, `StudentGuardian`, `Enrollment`.
 
 No database schema migration, third-party dependency or nursery-report deployment was needed for the importer. The Middle update replaced the same command file and remains compatible with the Baby format.
 
@@ -331,4 +331,4 @@ These are historical test results, not a claim that production verification is c
 
 Preserve records with academic/financial history. The importer provides no delete/undo command. If a committed import needs correction, use reviewed application corrections; do not delete the cohort or restore an old database over newer activity without accounting for subsequent work.
 
-Related deployment guides: [Baby](NAMECHEAP_STUDENT_ROSTER_IMPORT.md), [Middle](NAMECHEAP_MIDDLE_ROSTER_IMPORT.md). Milestones are tracked in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md).
+Related deployment guides: [Baby](../deployment/NAMECHEAP_STUDENT_ROSTER_IMPORT.md), [Middle](../deployment/NAMECHEAP_MIDDLE_ROSTER_IMPORT.md). Milestones are tracked in [DEVELOPMENT_PLAN.md](../../DEVELOPMENT_PLAN.md).

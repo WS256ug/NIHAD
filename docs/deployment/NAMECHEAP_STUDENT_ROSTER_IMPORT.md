@@ -1,6 +1,6 @@
 # Import Baby / Lillies roster on Namecheap
 
-See [Student roster import reference](STUDENT_ROSTER_IMPORT_REFERENCE.md) for the consolidated history, code explanation, troubleshooting and hosted verification. The later Middle package supports both formats; do not replace it with the older Baby command.
+See [Student roster import reference](../imports/STUDENT_ROSTER_IMPORT_REFERENCE.md) for the consolidated history, code explanation, troubleshooting and hosted verification. The later Middle package supports both formats; do not replace it with the older Baby command.
 
 Prepared 2026-10-30. The user explicitly authorised 2026-01-01 as the temporary date of birth for every learner, for school-admin correction later, and retaining the supplied guardian relationships.
 

@@ -1,6 +1,6 @@
 # Middle Class roster import
 
-See [Student roster import reference](STUDENT_ROSTER_IMPORT_REFERENCE.md) for the consolidated Baby/Middle history, code explanation, troubleshooting and hosted verification.
+See [Student roster import reference](../imports/STUDENT_ROSTER_IMPORT_REFERENCE.md) for the consolidated Baby/Middle history, code explanation, troubleshooting and hosted verification.
 
 Updated 2026-10-30. User requested the same import process as Baby and explicitly confirmed admission/enrollment date 2026-10-30. Temporary birth date remains 2026-01-01 for school-admin correction; supplied guardian relationships are preserved.
 

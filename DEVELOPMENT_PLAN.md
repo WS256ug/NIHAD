@@ -788,3 +788,35 @@ explicit payment/charge reversals; its ten targeted tests pass.
 - Nursery reports retain learning-area observations only and go directly to headteacher/DOS review.
 - Verified package integrity, baseline/already-installed compatibility, mismatch rejection, and reconstructed application parity with the locally tested tree (excluding independent commands). Local full suite: 382 tests passed.
 - Next milestone: upload and run the hosted compatibility check, back up, apply migrations/static collection, restart, configure nursery assignments and perform staff acceptance checks using NAMECHEAP_NURSERY_UPDATE.md. No hosted writes performed.
+
+## Existing report aggregation correction (2026-11-25)
+
+- Hosted read-only output confirmed assessment 25 uses scheme 13 with aggregation disabled; current Primary scheme 23 enables all-subject aggregation and has divisions I–U.
+- Added enable_report_aggregation: preview by default, explicit expected/target schemes, administrator authorization, same-section numeric configuration and unchanged grade-band/point checks, per-report result validation, atomic audited correction revisions and preserved historical snapshots/marks. Uses the existing returned-sheet review workflow.
+- Packaged the command and hosted instructions in output/namecheap-report-aggregation-fix.zip. No live changes performed.
+- Verification: all 385 tests pass; Django system checks, migration-drift check and diff checks pass.
+- Next milestone: upload package, preview assessment 25 with schemes 13 -> 23, review output, back up and apply; resubmit/review sheets, close assessment, regenerate and review new report revisions before publication.
+
+## Resume existing aggregation correction drafts (2026-11-25)
+
+- Hosted output showed assessment 25 already closed with empty version-2 correction drafts 492–496, preserving original review reports 315–319. The initial command correctly refused this previously unsupported state without saving changes.
+- Updated the command to reuse a complete set of valid empty correction drafts, preserving their IDs, reasons and previous versions and leaving the assessment closed. Mixed states and invalid correction histories are rejected. Sheet review and report generation remain enforced by the normal workflow.
+- Rebuilt and verified output/namecheap-report-aggregation-fix.zip and updated hosted instructions.
+- Verification: focused tests pass; full Django test runner reports all 387 tests OK; system and migration-drift checks pass. PowerShell's redirected test invocation reported exit 1 despite the test runner's OK result.
+- Next milestone: re-upload the updated package, preview and apply schemes 13 -> 23 for assessment 25, then generate the existing version-2 drafts and review their aggregates/divisions. No live writes performed locally.
+
+## Islamic End-Term single-set correction (2026-11-25)
+
+- User confirmed Islamic End-Term assessments 28–32 (P.1–P.5) should use one set; teachers entered Set One under the mistaken two-set configuration.
+- Added convert_islamic_single_set with preview-by-default, explicit assessment batch, administrator authorization and all-or-nothing transactions. Requires open two-set Islamic assessments without reports; rejects Set Two/non-Set-One marks or sheets. Preserves marks/absence values and IDs, moves set links, increments revisions, audits prior sheet snapshots and returns sheets for fresh review. Single-set scores count at 100%; shared type defaults and grading remain unchanged.
+- Packaged command and deployment instructions in output/namecheap-islamic-single-set-fix.zip and verified archive contents.
+- Verification: all 391 tests pass, including score-preserving report generation, absence, batch/audit rollback, preview and authorization/data guards; system, migration-drift and diff checks pass.
+- Next milestone: upload package, preview 28–32, inspect counts, then back up and apply. Teachers review/resubmit single-set sheets before normal approval, closing and report generation. No hosted changes performed locally.
+
+
+## Local documentation organization (2026-11-25)
+
+- Preserved and moved 18 root guides into docs/architecture, docs/requirements, docs/guides, docs/imports and docs/deployment. Added docs/README.md and repaired relative links. Root README.md, AGENTS.md and DEVELOPMENT_PLAN.md remain in place.
+- Removed 14 obsolete root test logs. Kept release archives, historical package snapshots, student review records, runtime files and local data.
+- Validation: documentation links and preserved guide contents checked; Django system check passed.
+- Next milestone: continue hosted Islamic single-set conversion verification using docs/deployment/NAMECHEAP_ISLAMIC_SINGLE_SET_FIX.md.

@@ -1,5 +1,7 @@
 # NIHAD School Management
 
+Documentation: [browse all guides](docs/README.md).
+
 A Django school management system being built in the verified phases defined in
 [AGENTS.md](AGENTS.md). Phases 1–4 provide accounts, school configuration,
 student/guardian records and enrollment history.
@@ -238,7 +240,7 @@ promotion and populated domain dashboards follow in subsequent phases.
 There is no public registration.
 
 See [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md) for progress and
-[FEATURES.md](FEATURES.md) for implemented and planned functionality.
+[FEATURES.md](docs/requirements/FEATURES.md) for implemented and planned functionality.
 
 
 ## Managing grades
@@ -393,4 +395,4 @@ the updated application: `python manage.py migrate`.
 
 ## Islamic Studies reports
 
-See [ISLAMIC_STUDIES.md](ISLAMIC_STUDIES.md) for religion-based eligibility, subject/assessment setup, historical data rules and Namecheap migration instructions.
+See [ISLAMIC_STUDIES.md](docs/guides/ISLAMIC_STUDIES.md) for religion-based eligibility, subject/assessment setup, historical data rules and Namecheap migration instructions.

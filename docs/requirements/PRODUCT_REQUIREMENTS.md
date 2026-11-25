@@ -1,6 +1,6 @@
 # Product requirements
 
-The complete requirements and rules are maintained in [AGENTS.md](AGENTS.md).
+The complete requirements and rules are maintained in [AGENTS.md](../../AGENTS.md).
 This summary identifies the scope and constraints for implementation.
 
 Build a school management system for nursery and primary sections with academic
