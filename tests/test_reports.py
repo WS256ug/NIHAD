@@ -1,6 +1,8 @@
 from copy import deepcopy
+from io import StringIO
 from unittest.mock import patch
 from django.core.exceptions import PermissionDenied, ValidationError
+from django.core.management import call_command
 from django.test import Client
 from django.urls import reverse
 from apps.accounts.models import User
@@ -29,6 +31,26 @@ class ReportTestCase(GradingTestCase):
 
 
 class ReportTests(ReportTestCase):
+    def test_bulk_publish_previews_then_approves_and_publishes(self):
+        report = teacher_comment(self.generated(), 'Good progress.', self.teacher.user)
+        actor = self.users[User.Role.SUPER_ADMIN]
+        output = StringIO()
+        call_command('publish_reports', actor=actor.username, stdout=output)
+        self.assertIn('Awaiting headteacher review: 1', output.getvalue())
+        report.refresh_from_db()
+        self.assertEqual(report.status, StudentReport.Status.REVIEW)
+
+        call_command(
+            'publish_reports', actor=actor.username, headteacher_name='Nantaba Sharifah',
+            apply=True, stdout=output,
+        )
+        report.refresh_from_db()
+        self.assertEqual(report.status, StudentReport.Status.PUBLISHED)
+        self.assertTrue(report.headteacher_comment)
+        self.assertIsNotNone(report.published_at)
+        self.assertEqual(report.updated_by, actor)
+        self.assertEqual(report.snapshot['headteacher_name'], 'Nantaba Sharifah')
+
     def test_complete_review_publication_workflow(self):
         report = self.published()
         self.assertEqual(report.status, 'published')

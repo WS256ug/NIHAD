@@ -128,7 +128,7 @@ def teacher_comment(report, comment, actor):
 
 
 @transaction.atomic
-def review_report(report, comment, approve, actor):
+def review_report(report, comment, approve, actor, *, headteacher_name=None):
     if not has_role(actor, User.Role.HEADTEACHER, User.Role.DOS):
         raise PermissionDenied
     school = lock_school()
@@ -142,7 +142,7 @@ def review_report(report, comment, approve, actor):
                 report.snapshot = {**report.snapshot, 'headteacher_comment_suggestion': suggestion}
     if report.status != 'review' or not comment.strip():
         raise ValidationError('Review requires a submitted report and a headteacher comment.')
-    report.snapshot = {**report.snapshot, 'headteacher_name': actor.get_full_name() or actor.username, 'headteacher_comment_date': timezone.localdate().isoformat()}
+    report.snapshot = {**report.snapshot, 'headteacher_name': headteacher_name or actor.get_full_name() or actor.username, 'headteacher_comment_date': timezone.localdate().isoformat()}
     report.headteacher_comment = comment.strip()
     report.status = 'approved' if approve else 'draft'
     if not approve and report.snapshot.get('nursery_progress'):
